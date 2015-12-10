@@ -7,7 +7,7 @@
 <ul>  
 <li>DSO and DUE 
 <ul>
-<li>Section 4 </li>
+<li>Section 4 <a href="http://pan.baidu.com/s/1pJU04aR">12.7</a></li>
 <li>Appendix</li>
 </ul>
 </li>
