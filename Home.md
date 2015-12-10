@@ -7,8 +7,8 @@
 <ul>  
 <li>DSO and DUE 
 <ul>
-<li>Memo for link flow pattern <a href="./documents/DSODUE/Link flow pattern(11.25).pdf">11.25</a></li>
-<li>Section 4 <a href="./documents/DSODUE/4Analysis in a corridor network(12.7).pdf">12.7</a></li>
+<li>Memo for link flow pattern </li>
+<li>Section 4 </li>
 <li>Appendix</li>
 </ul>
 </li>
