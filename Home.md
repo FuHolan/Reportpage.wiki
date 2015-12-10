@@ -7,7 +7,6 @@
 <ul>  
 <li>DSO and DUE 
 <ul>
-<li>Memo for link flow pattern </li>
 <li>Section 4 </li>
 <li>Appendix</li>
 </ul>
